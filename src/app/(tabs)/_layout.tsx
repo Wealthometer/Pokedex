@@ -1,0 +1,24 @@
+import { Icon, Label, NativeTabs } from "expo-router/unstable-native-tabs";
+
+export default function TabLayout() {
+  return (
+    <NativeTabs>
+      <NativeTabs.Trigger name="pokedex">
+        <Icon
+          sf={{ default: "list.bullet", selected: "list.bullet" }}
+          drawable="ic_menu_sort_by_size"
+          selectedColor="#E3350D"
+        />
+        <Label>Pokedex</Label>
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="favorites">
+        <Icon
+          sf={{ default: "heart", selected: "heart.fill" }}
+          drawable="star_on"
+          selectedColor="#E3350D"
+        />
+        <Label>Favorites</Label>
+      </NativeTabs.Trigger>
+    </NativeTabs>
+  );
+}
