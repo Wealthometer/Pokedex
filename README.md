@@ -21,16 +21,6 @@ A React Native mobile app built with Expo that lets you browse, search, and favo
 - TypeScript
 - AsyncStorage for persistence
 
-## Video Tutorial
-
-Watch and build this Pokedex step by step:
-
-<p align="center">
-  <a href="https://youtu.be/nARu6acI5kM" target="_blank">
-    <img src="https://img.youtube.com/vi/nARu6acI5kM/maxresdefault.jpg" alt="How I’d Learn React Native Today (2026 Edition)" width="100%" />
-  </a>
-</p>
-
 ## Getting Started
 
 1. Install dependencies
@@ -59,9 +49,6 @@ src/
   theme/            # Colors & type color palettes
 ```
 
-[![Youtube](https://img.shields.io/static/v1?label=SimonGrimm&message=Subscribe&logo=YouTube&color=FF0000&style=for-the-badge)](https://www.youtube.com/@devsimon?sub_confirmation=1)
-
-[![Twitter Follow](https://img.shields.io/twitter/follow/schlimmson?color=1DA1F2&label=Followers&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?&screen_name=schlimmson)
 
 ## 🚀 More
 
@@ -69,4 +56,3 @@ src/
 
 Enjoyed this project? Learn to use React Native to build production-ready, native mobile apps for both iOS and Android based on your existing web development skills.
 
-<a href="https://galaxies.dev"><img src="banner.png" height="auto" width="100%"></a>
